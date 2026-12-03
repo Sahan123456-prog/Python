@@ -5,3 +5,5 @@ df = pd.read_csv('titanic.csv', sep=',')
 print(df.head())
 
 df.describe()
+
+df.info()
