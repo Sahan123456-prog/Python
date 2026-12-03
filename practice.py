@@ -1290,3 +1290,31 @@ print(arr)
 #output: array('i', [1, 2, 3, 4])
 
 print ("---------------------------------")
+
+def welcome() :
+    print("Good Morning")
+
+welcome()
+
+#output: Good Morning
+
+def add(a, b):
+    total = a + b
+    print("The sum is ", total)
+add(10, 20)
+x = 2
+y = 3
+add(x, y)
+
+#output: The sum is 30
+#output: The sum is 5
+
+def add(a, b):
+    total: a + b
+    print("a:%d b:%d" %(a, b))
+    print("The sum is ", total)
+
+add(10, 20)
+
+#output: a:10 b:20
+#output: The sum is 30
