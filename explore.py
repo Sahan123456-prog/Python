@@ -4,6 +4,13 @@ import pandas as pd
 df = pd.read_csv('titanic.csv', sep=',')
 print(df.head())
 
-df.describe()
+df['Travelalone'] = np.where(
+    (df['SibSp'] + df['Parch']) > 0,
+    0, 1
+).astype('uint8')
+
+print(df.describe())
+
+print(df['Travelalone'])
 
 df.info()
