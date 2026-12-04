@@ -17,4 +17,12 @@ df1 = df.drop(['PassengerId', 'Name', 'Ticket', 'Cabin'], axis=1)
 
 print(df1.head())
 
+df1.isna().sum()
+
+print(df1.isna().sum())
+
+df1 = df1['Age'].fillna(df1['Age'].median(skipna=True))
+
+print(df1.head())
+
 df1.info()
