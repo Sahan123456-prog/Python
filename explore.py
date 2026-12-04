@@ -13,4 +13,8 @@ print(df.describe())
 
 print(df['Travelalone'])
 
-df.info()
+df1 = df.drop(['PassengerId', 'Name', 'Ticket', 'Cabin'], axis=1)
+
+print(df1.head())
+
+df1.info()
