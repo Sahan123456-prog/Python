@@ -21,8 +21,14 @@ df1.isna().sum()
 
 print(df1.isna().sum())
 
-df1 = df1['Age'].fillna(df1['Age'].median(skipna=True))
+df1['Age'] = df1['Age'].fillna(df1['Age'].median(skipna=True))
 
 print(df1.head())
+
+df_titanic = pd.get_dummies(
+    df1, columns=['Pclass', 'Embarked', 'Sex'], drop_first=True,
+    dtype=int
+)
+print(df_titanic.head())
 
 df1.info()
