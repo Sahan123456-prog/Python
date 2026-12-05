@@ -51,4 +51,13 @@ df_MM = pd.DataFrame(
 
 print(df_MM.head())
 
+df_SS = trans_SS.fit_transform(x)
+
+df_SS = pd.DataFrame(
+    df_SS,
+    columns = x.columns
+)
+
+print(df_SS.head())
+
 df1.info()
