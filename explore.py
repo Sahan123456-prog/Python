@@ -1,6 +1,8 @@
 import numpy as np
 import pandas as pd
 
+from sklearn.preprocessing import MinMaxScaler, StandardScaler
+
 df = pd.read_csv('titanic.csv', sep=',')
 print(df.head())
 
@@ -30,5 +32,23 @@ df_titanic = pd.get_dummies(
     dtype=int
 )
 print(df_titanic.head())
+
+x = df_titanic.drop(['Survived'], axis=1)
+y = df_titanic['Survived']
+
+print(x.head())
+print(y.head())
+
+trans_MM = MinMaxScaler()
+trans_SS = StandardScaler()
+
+df_MM = trans_MM.fit_transform(x)
+
+df_MM = pd.DataFrame(
+    df_MM,
+    columns = x.columns
+)
+
+print(df_MM.head())
 
 df1.info()
