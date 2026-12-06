@@ -27,4 +27,4 @@ for i in values:
     train_acc = accuracy_score(y_train, train_yhat)
     train_scores.append(train_acc)
     test_yhat = model.predict(X_test)
-    
+    test_acc = accuracy_score(y_test, test_yhat)
