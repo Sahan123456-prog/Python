@@ -29,3 +29,4 @@ for i in values:
     test_yhat = model.predict(X_test)
     test_acc = accuracy_score(y_test, test_yhat)
     test_scores.append(test_acc)
+    print(">%d, train: %.3f, test: %.3f" % (i, train_acc, test_acc))
