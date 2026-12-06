@@ -21,3 +21,5 @@ train_scores, test_scores = list(), list()
 values = [i for i in range(1, 21)]
 
 for i in values:
+    model = DecisionTreeClassification(max_depth = i)
+    
