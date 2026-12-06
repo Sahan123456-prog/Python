@@ -21,7 +21,7 @@ train_scores, test_scores = list(), list()
 values = [i for i in range(1, 21)]
 
 for i in values:
-    model = DecisionTreeClassification(max_depth = i)
+    model = DecisionTreeClassifier(max_depth = i)
     model.fit(X_train, y_train)
     train_yhat = model.predict(X_train)
     train_acc = accuracy_score(y_train, train_yhat)
