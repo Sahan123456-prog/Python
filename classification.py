@@ -18,3 +18,5 @@ X_train, X_test, y_train, y_test = train_test_split(
 
 train_scores, test_scores = list(), list()
 
+values = [i for i in range(1, 21)]
+
