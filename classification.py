@@ -25,3 +25,4 @@ for i in values:
     model.fit(X_train, y_train)
     train_yhat = model.predict(X_train)
     train_acc = accuracy_score(y_train, train_yhat)
+    train_scores.append(train_acc)
