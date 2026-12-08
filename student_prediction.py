@@ -24,3 +24,8 @@ data = {
 df = pd.DataFrame(data)
 
 print(df)
+
+X = df.drop('Result', axis=1)
+
+y = df['Result']
+
