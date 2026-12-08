@@ -46,3 +46,7 @@ print(y_pred)
 
 print("Actual Results: ")
 print(y_test.values)
+
+accuracy = accuracy_score(y_test, y_pred)
+
+print("Model Accuracy:", accuracy*100, "%")
