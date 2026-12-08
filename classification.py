@@ -30,3 +30,11 @@ for i in values:
     test_acc = accuracy_score(y_test, test_yhat)
     test_scores.append(test_acc)
     print(">%d, train: %.3f, test: %.3f" % (i, train_acc, test_acc))
+
+pyplot.plot(values, train_scores, label='Train')
+pyplot.plot(values, test_scores, label='Test')
+
+pyplot.xlabel('max_depth')
+pyplot.ylabel('Accuracy')
+pyplot.legend()
+pyplot.show()
