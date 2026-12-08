@@ -4,3 +4,23 @@ import matplotlib.pyplot as plt
 from sklearn.model_selection import train_test_split
 from sklearn.tree import DecisionTreeClassifier
 from sklearn.metrics import accuracy_score
+
+data = {
+    'StudyHours' : [1, 2, 3, 4, 5, 6, 7, 8, 2, 3, 5, 6, 7, 8, 1, 4, 6, 9, 3, 7],
+
+    'Attendance' : [40, 50, 55, 60, 65, 70, 75, 90, 45, 55,
+                   70, 80, 85, 95, 30, 65, 75, 98, 50, 90],
+
+    'PreviousMarks' : [20, 30, 35, 40, 50, 55, 60, 85, 25, 35,
+                      55, 65, 70, 90, 15, 45, 60, 95, 30, 80],
+
+    'SleepHours' : [5, 6, 6, 7, 7, 8, 7, 8, 5, 6,
+                   7, 8, 7, 8, 4, 6, 7, 9, 5, 8],
+
+    'Result' : [0, 0, 0, 0, 1, 1, 1, 1, 0, 0,
+               1, 1, 1, 1, 0, 0, 1, 1, 0, 1]
+}
+
+df = pd.DataFrame(data)
+
+print(df)
