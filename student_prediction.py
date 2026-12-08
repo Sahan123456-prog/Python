@@ -64,3 +64,32 @@ if prediction[0] == 1:
     print("Student Result: PASS")
 else:
     print("Student Result: FAIL") 
+
+train_scores = []
+test_scores = []
+
+values = range(1, 11)
+
+for i in values:
+
+    model = DecisionTreeClassifier(
+        max_depth = i,
+        random_state = 42
+    )
+
+    model.fit(X_train, y_train)
+
+    train_pred = model.predict(X_train)
+    train_acc = accuracy_score(y_train, train_pred)
+
+    test_pred = model.predict(X_test)
+    test_acc = accuracy_score(y_test, test_pred)
+
+    train_scores.append(train_acc)
+    test_scores.append(test_acc)
+
+    print(
+        f"Depth: {i},"
+        f"Train: {train_acc:.2f},"
+        f"Test: {test_acc:.2f}"
+    )
