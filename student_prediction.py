@@ -38,3 +38,11 @@ X_train, X_test, y_train, y_test = train_test_split(
 model = DecisionTreeClassifier(max_depth=3)
 
 model.fit(X_train, y_train)
+
+y_pred = model.predict(X_test)
+
+print("Predicted Results: ")
+print(y_pred)
+
+print("Actual Results: ")
+print(y_test.values)
