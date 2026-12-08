@@ -93,3 +93,14 @@ for i in values:
         f"Train: {train_acc:.2f},"
         f"Test: {test_acc:.2f}"
     )
+
+    plt.plot(values, train_scores, label = 'Training Accuracy')
+    plt.plot(values, test_scores, label = 'Testing Accuracy')
+
+    plt.xlabel('Tree Max Depth')
+    plt.ylabel('Accuracy')
+
+    plt.title('Overfitting and Underfitting Detection')
+
+    plt.legend()
+    plt.show()
