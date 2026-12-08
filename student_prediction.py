@@ -50,3 +50,17 @@ print(y_test.values)
 accuracy = accuracy_score(y_test, y_pred)
 
 print("Model Accuracy:", accuracy*100, "%")
+
+new_student = pd.DataFrame({
+    'StudyHours' : [7],
+    'Attendance' : [85],
+    'PreviousMarks' : [75],
+    'SleepHours' : [8]
+})
+
+prediction = model.predict(new_student)
+
+if prediction[0] == 1:
+    print("Student Result: PASS")
+else:
+    print("Student Result: FAIL") 
