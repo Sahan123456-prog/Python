@@ -31,8 +31,8 @@ for i in values:
     test_scores.append(test_acc)
     print(">%d, train: %.3f, test: %.3f" % (i, train_acc, test_acc))
 
-pyplot.plot(values, train_scores, label='Train')
-pyplot.plot(values, test_scores, label='Test')
+pyplot.plot(values, train_scores, '-o', label='Train')
+pyplot.plot(values, test_scores, '-o', label='Test')
 
 pyplot.xlabel('max_depth')
 pyplot.ylabel('Accuracy')
