@@ -38,3 +38,28 @@ pyplot.xlabel('max_depth')
 pyplot.ylabel('Accuracy')
 pyplot.legend()
 pyplot.show()
+
+from sklearn.model_selection import GridSearchCV
+
+param_grid = {
+    'criterion' : ['gini', 'entropy'],
+    'max_depth' : [2, 4, 6, 10, 20],
+    'min_samples_split' : [5, 10, 20, 50, 100]
+}
+
+clf = GridSearchCV(
+    DecisionTreeClassifier(),
+    param_grid,
+    cv=3,
+    n_jobs=-1,
+    scoring='accuracy'
+)
+
+clf.fit(X_train, y_train)
+
+print('Show Best Parameters:', clf.best_params_)
+
+clf.best_estimator_
+
+print(accuracy_score(y_train, clf.best_estimator_.predict(X_train)))
+print(accuracy_score(y_test, clf.best_estimator_.predict(X_test)))
