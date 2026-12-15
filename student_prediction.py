@@ -188,3 +188,5 @@ plt.legend()
 plt.grid(True)
 
 plt.show()
+
+from sklearn.model_selection import GridSearchCV
