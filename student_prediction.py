@@ -190,3 +190,9 @@ plt.grid(True)
 plt.show()
 
 from sklearn.model_selection import GridSearchCV
+
+param_grid = {
+    'criterion' : ['gini', 'entropy'],
+    'max_depth' : [2, 4, 6, 10, 20],
+    'min_samples_split' : [5, 10, 20, 50, 100]
+}
