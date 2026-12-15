@@ -196,3 +196,11 @@ param_grid = {
     'max_depth' : [2, 4, 6, 10, 20],
     'min_samples_split' : [5, 10, 20, 50, 100]
 }
+
+clf = GridSearchCV(
+    DecisionTreeClassifier(),
+    param_grid,
+    cv=3,
+    n_jobs=-1,
+    scoring='accuracy'
+)
