@@ -204,3 +204,12 @@ clf = GridSearchCV(
     n_jobs=-1,
     scoring='accuracy'
 )
+
+clf.fit(X_train, y_train)
+
+print('Show Best Parameters:', clf.best_params_)
+
+clf.best_estimator_
+
+print(accuracy_score(y_train, clf.best_estimator_.predict(X_train)))
+print(accuracy_score(y_test, clf.best_estimator_.predict(X_test)))
