@@ -11,3 +11,7 @@ housing = fetch_california_housing()
 housing_df = pd.DataFrame(data = housing.data, columns = housing.feature_names)
 
 housing_df['HousePrice'] = housing.target
+
+housing_df.head()
+
+print(housing_df.head())
