@@ -4,3 +4,6 @@ import matplotlib.pyplot as plt
 import seaborn as sns
 import statsmodels.api as sm
 from sklearn import datasets
+
+from sklearn.datasets import fetch_california_housing
+housing = fetch_california_housing()
