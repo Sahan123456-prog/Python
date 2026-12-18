@@ -58,3 +58,6 @@ plt.xlabel('MedInc')
 plt.ylabel('HousePrice')
 plt.grid(True)
 plt.show()
+
+from statsmodels.stats.outliers_influence import variance_inflaction_factor
+housing_df_vif = housing_df.drop('HousePrice', axis = 1)
