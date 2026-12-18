@@ -15,3 +15,5 @@ housing_df['HousePrice'] = housing.target
 housing_df.head()
 
 print(housing_df.head())
+
+housing_df.describe()
