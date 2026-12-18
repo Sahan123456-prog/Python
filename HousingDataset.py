@@ -68,3 +68,4 @@ vif_data["VIF"] = [
     variance_inflation_factor(housing_df_vif.values, i)
     for i in range(len(housing_df_vif.columns))
 ]
+print(vif_data)
