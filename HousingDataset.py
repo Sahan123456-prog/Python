@@ -37,3 +37,4 @@ housing_df.plot (
     colorbar = True,
     figsize = (10, 8)
 )
+plt.show()
