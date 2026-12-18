@@ -75,3 +75,4 @@ housing_df = housing_df.drop(['Latitude', 'Longitude'], axis = 1)
 cols_to_convert = ['MedInc', 'HouseAge', 'AveRooms', 'AveBedrms', 'Population', 'AveOccup']
 
 housing_df[cols_to_convert]  = housing_df[cols_to_convert].apply(pd.to_numeric, errors = 'coerce')
+housing_df['HousePrice'] = pd.to_numeric(housing_df['HousePrice'], errors = 'coerce')
