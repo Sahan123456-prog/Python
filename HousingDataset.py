@@ -82,3 +82,4 @@ model = sm.OLS(y, X).fit()
 print(model.summary())
 
 residuals = model.resid
+plt.figure(figsize = (10, 5))
