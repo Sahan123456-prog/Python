@@ -38,3 +38,5 @@ housing_df.plot (
     figsize = (10, 8)
 )
 plt.show()
+
+corr = housing_df.corr()
