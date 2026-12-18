@@ -69,3 +69,5 @@ vif_data["VIF"] = [
     for i in range(len(housing_df_vif.columns))
 ]
 print(vif_data)
+
+housing_df = housing_df.drop(['Latitude', 'Longitude'], axis = 1)
