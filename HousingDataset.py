@@ -93,3 +93,5 @@ plt.axhline(y = 0, color = 'red', linestyle = '--')
 plt.title("Residuals vs Predicted")
 
 plt.ylabel("Residuals")
+
+plt.show()
