@@ -78,3 +78,4 @@ housing_df[cols_to_convert]  = housing_df[cols_to_convert].apply(pd.to_numeric, 
 housing_df['HousePrice'] = pd.to_numeric(housing_df['HousePrice'], errors = 'coerce')
 X = sm.add_constant(housing_df.drop('HousePrice', axis = 1))
 y = housing_df['HousePrice']
+model = sm.OLS(y, X).fit()
