@@ -88,3 +88,4 @@ sns.histplot(residuals, kde = True)
 plt.title('Residuals Distribution')
 
 plt.subplot(1, 2, 2)
+plt.scatter(model.predict(X), residuals)
