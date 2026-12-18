@@ -41,3 +41,10 @@ plt.show()
 
 corr = housing_df.corr()
 plt.figure(figsize = (10, 8))
+sns.heatmap (
+    corr,
+    annot = True,
+    cmap = "coolwarm",
+    fmt = ".2f",
+    linewidth = 0.5
+)
