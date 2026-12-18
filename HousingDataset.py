@@ -21,3 +21,5 @@ housing_df.describe()
 print(housing_df.describe())
 
 print(housing_df.isna().sum())
+
+sns.pairplot(housing_df, height=3)
