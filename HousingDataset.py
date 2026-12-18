@@ -25,3 +25,15 @@ print(housing_df.isna().sum())
 sns.pairplot(housing_df, height=3)
 plt.suptitle('Pairplot of Features against HousePrice', y=1.02)
 plt.show()
+housing_df.plot (
+    kind = "scatter",
+    x = "Longitude",
+    y = "Latitude",
+    alpha = 0.4,
+    s = housing_df['Population']/100,
+    label = "Population",
+    c = "HousePrice",
+    cmap = "jet",
+    colorbar = True,
+    figsize = (10, 8)
+)
