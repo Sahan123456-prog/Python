@@ -53,3 +53,6 @@ medinc = housing_df['MedInc']
 houseprice = housing_df['HousePrice']
 plt.figure(figsize = (8, 6))
 plt.scatter(medinc,houseprice, alpha = 0.5, color = 'blue')
+plt.title('Scatter Plot of MedInc vs HousePrice')
+plt.xlabel('MedInc')
+plt.ylabel('HousePrice')
