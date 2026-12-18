@@ -80,3 +80,5 @@ X = sm.add_constant(housing_df.drop('HousePrice', axis = 1))
 y = housing_df['HousePrice']
 model = sm.OLS(y, X).fit()
 print(model.summary())
+
+residuals = model.resid
