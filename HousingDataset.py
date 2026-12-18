@@ -95,3 +95,5 @@ plt.title("Residuals vs Predicted")
 plt.ylabel("Residuals")
 
 plt.show()
+
+print("Model coefficients: \n", model.params)
