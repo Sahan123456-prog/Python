@@ -86,3 +86,5 @@ plt.figure(figsize = (10, 5))
 plt.subplot(1, 2, 1)
 sns.histplot(residuals, kde = True)
 plt.title('Residuals Distribution')
+
+plt.subplot(1, 2, 2)
