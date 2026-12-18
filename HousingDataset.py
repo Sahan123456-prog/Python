@@ -48,3 +48,4 @@ sns.heatmap (
     fmt = ".2f",
     linewidth = 0.5
 )
+corr["HousePrice"].abs().sort_values(ascending = False)
