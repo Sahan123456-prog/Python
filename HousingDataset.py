@@ -89,3 +89,4 @@ plt.title('Residuals Distribution')
 
 plt.subplot(1, 2, 2)
 plt.scatter(model.predict(X), residuals)
+plt.axhline(y = 0, color = 'red', linestyle = '--')
