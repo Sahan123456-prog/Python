@@ -59,8 +59,12 @@ plt.ylabel('HousePrice')
 plt.grid(True)
 plt.show()
 
-from statsmodels.stats.outliers_influence import variance_inflaction_factor
+from statsmodels.stats.outliers_influence import variance_inflation_factor
 housing_df_vif = housing_df.drop('HousePrice', axis = 1)
 housing_df_vif = housing_df_vif.apply(pd.to_numeric, errors = 'coerce')
 vif_data = pd.DataFrame()
 vif_data["Feature"] = housing_df_vif.columns
+vif_data["VIF"] = [
+    variance_inflation_factor(housing_df_vif.values, i)
+    for i in range(len(housing_df_vif.columns))
+]
