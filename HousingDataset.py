@@ -103,3 +103,5 @@ from sklearn.metrics import mean_squared_error, r2_score
 predictions = model.predict(X)
 
 print("R square Score: ", r2_score(y, predictions))
+
+print("MSE: ", mean_squared_error(y, predictions))
