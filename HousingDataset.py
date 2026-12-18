@@ -91,3 +91,5 @@ plt.subplot(1, 2, 2)
 plt.scatter(model.predict(X), residuals)
 plt.axhline(y = 0, color = 'red', linestyle = '--')
 plt.title("Residuals vs Predicted")
+
+plt.ylabel("Residuals")
