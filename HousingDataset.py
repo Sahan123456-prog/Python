@@ -17,3 +17,7 @@ housing_df.head()
 print(housing_df.head())
 
 housing_df.describe()
+
+print(housing_df.describe())
+
+print(housing_df.isna().sum())
