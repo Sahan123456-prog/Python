@@ -23,3 +23,4 @@ print(housing_df.describe())
 print(housing_df.isna().sum())
 
 sns.pairplot(housing_df, height=3)
+plt.suptitle('Pairplot of Features against HousePrice', y=1.02)
