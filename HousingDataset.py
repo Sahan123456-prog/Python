@@ -51,3 +51,4 @@ sns.heatmap (
 corr["HousePrice"].abs().sort_values(ascending = False)
 medinc = housing_df['MedInc']
 houseprice = housing_df['HousePrice']
+plt.figure(figsize = (8, 6))
