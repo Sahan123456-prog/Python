@@ -71,3 +71,5 @@ vif_data["VIF"] = [
 print(vif_data)
 
 housing_df = housing_df.drop(['Latitude', 'Longitude'], axis = 1)
+
+cols_to_convert = ['MedInc', 'HouseAge', 'AveRooms', 'AveBedrms', 'Population', 'AveOccup']
