@@ -40,3 +40,4 @@ housing_df.plot (
 plt.show()
 
 corr = housing_df.corr()
+plt.figure(figsize = (10, 8))
